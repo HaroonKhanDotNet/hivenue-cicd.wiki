@@ -1,3 +1,8 @@
+#### [Hivenue Riipen Pages - https://beyondthecloud.riipen.com/teams/QVdXDavV](https://beyondthecloud.riipen.com/teams/QVdXDavV)
+
+`Version: 1.0.0`
+
+`Project Kick-off: Tue 2024 Oct 15 | 60Hrs. per 6 Weeks`
 
 **Note:** This is a *Business Requirement Document* (**BRD**) which is a *Work in Progress* (**WIP**) and will serve as a *Service Level Agreement* (**SLA**) between ***Hivenue*** and ***BTC6*** (Beyond The Cloud Team #06).
 
@@ -13,13 +18,6 @@
 - **Haroon Khan** (He/His/Him)
 - **Jayme Liao** (She/Her)
 - **Mingxia Zeng** (She/Her)
-
-#
-#### [Hivenue Riipen Pages - https://beyondthecloud.riipen.com/teams/QVdXDavV](https://beyondthecloud.riipen.com/teams/QVdXDavV)
-
-`Version: 1.0.0`
-
-`Project Kick-off: Tue 2024 Oct 15 | 60Hrs. per 6 Weeks`
 
 ## Requirement:
 Hivenue need to integrate ***Development Environment*** with a ***CI/CD Pipeline*** to *automate* production deployment.
