@@ -1,5 +1,4 @@
 # Hivenue CI/CD Pipeline
-[BRD.md](https://github.com/user-attachments/files/17424877/BRD.md)
 
 `Version: 1.0.0`
 
