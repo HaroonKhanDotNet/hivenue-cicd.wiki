@@ -1,4 +1,5 @@
 # Hivenue CI/CD Pipeline
+[BRD.md](https://github.com/user-attachments/files/17424877/BRD.md)
 
 `Version: 1.0.0`
 
@@ -25,7 +26,7 @@
 ## Requirement:
 Hivenue need to integrate ***Development Environment*** with a ***CI/CD Pipeline*** to *automate* production deployment.
 
-![Hivenue CI/CD Pipeline](hivenue_cicd.svg)
+![Hivenue CI/CD](https://github.com/user-attachments/assets/9fd842c0-4228-46ce-a9b4-287886950859)
 
 ### CI/CD Pipeline Workflow
 1. **Build** (Packaging with Dependencies)
